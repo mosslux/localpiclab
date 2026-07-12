@@ -61,11 +61,8 @@ The LocalPicLab website source code is not open source. This repository exists t
 ## Links
 
 - Website: https://localpiclab.com
-- Sitemap: https://localpiclab.com/sitemap_index.xml
-- AI summary: https://localpiclab.com/llms.txt
 - Contact: contact@localpiclab.com
 
 ## Copyright
 
 Copyright © LocalPicLab. All rights reserved.
-
